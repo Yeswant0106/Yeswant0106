@@ -1,0 +1,18 @@
+name: Profile links
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check featured projects and public URLs
+        run: |
+          grep -q '^# ' README.md
+          for repo in CNAD Recovery-Failover-Plan FSAD-Skills-2025 cloud-native-application; do
+            url="https://github.com/Yeswant0106/$repo"
+            grep -Fq "]($url)" README.md
+            curl --fail --silent --show-error --location --retry 3 --max-time 30 -o /dev/null "$url"
+          done
