@@ -11,7 +11,7 @@ jobs:
       - name: Check featured projects and public URLs
         run: |
           grep -q '^# ' README.md
-          for repo in CNAD Recovery-Failover-Plan FSAD-Skills-2025 cloud-native-application; do
+          for repo in kubernetes-helm-deployment azure-disaster-recovery java-fullstack-development docker-apache-webserver springboot-invoice-api springboot-transport-api; do
             url="https://github.com/Yeswant0106/$repo"
             grep -Fq "]($url)" README.md
             curl --fail --silent --show-error --location --retry 3 --max-time 30 -o /dev/null "$url"
@@ -21,4 +21,4 @@ jobs:
         run: |
           test "$(grep -c '^# ' README.md)" -eq 1
           grep -Fq "/$GITHUB_REPOSITORY/actions/workflows/ci.yml/badge.svg?branch=main" README.md
-          test "$(grep -c '^| \[' README.md)" -eq 4
+          test "$(grep -c '^| \[' README.md)" -eq 6

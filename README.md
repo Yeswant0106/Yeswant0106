@@ -12,10 +12,12 @@ I’m a computer science engineering student looking for Java backend and cloud 
 
 | Project | What to review |
 | --- | --- |
-| [Spring Boot course API](https://github.com/Yeswant0106/FSAD-Skills-2025) | [Two service tests](https://github.com/Yeswant0106/FSAD-Skills-2025/blob/main/Skill-07-RestAPI/src/test/java/com/klu/restapi/service/CourseServiceTest.java) check that updates preserve the course ID and never create a missing record. |
-| [Kubernetes deployments with Helm](https://github.com/Yeswant0106/CNAD) | The [Deployment template](https://github.com/Yeswant0106/CNAD/blob/main/Lab-07-CICD-with-Helm-Deploy/cicd-app/templates/deployment.yaml) omits the replica count when autoscaling is enabled. |
-| [Docker and Apache](https://github.com/Yeswant0106/cloud-native-application) | [Follow the CI run](https://github.com/Yeswant0106/cloud-native-application/actions) from image build to HTTP checks for valid and missing pages. |
-| [Azure recovery plan](https://github.com/Yeswant0106/Recovery-Failover-Plan) | Review the SpendWise failover procedure alongside the architecture slides. |
+| [Spring Boot course API](https://github.com/Yeswant0106/java-fullstack-development) | [Two service tests](https://github.com/Yeswant0106/java-fullstack-development/blob/main/Skill-07-RestAPI/src/test/java/com/klu/restapi/service/CourseServiceTest.java) check that updates preserve the course ID and never create a missing record. |
+| [Kubernetes deployments with Helm](https://github.com/Yeswant0106/kubernetes-helm-deployment) | The [Deployment template](https://github.com/Yeswant0106/kubernetes-helm-deployment/blob/main/Lab-07-CICD-with-Helm-Deploy/cicd-app/templates/deployment.yaml) omits the replica count when autoscaling is enabled. |
+| [Docker and Apache](https://github.com/Yeswant0106/docker-apache-webserver) | [Follow the CI run](https://github.com/Yeswant0106/docker-apache-webserver/actions) from image build to HTTP checks for valid and missing pages. |
+| [Azure recovery plan](https://github.com/Yeswant0106/azure-disaster-recovery) | Review the SpendWise failover procedure alongside the architecture slides. |
+| [Invoice API](https://github.com/Yeswant0106/springboot-invoice-api) | Review how Spring Boot stores and lists invoices in MySQL. |
+| [Transport API](https://github.com/Yeswant0106/springboot-transport-api) | Follow a transport record from the POST endpoint to MySQL. |
 
 ## Inside the course API
 
@@ -27,6 +29,6 @@ flowchart LR
   D -->|No| G[404 Not Found]
 ```
 
-[Read the Spring Boot implementation](https://github.com/Yeswant0106/FSAD-Skills-2025/tree/main/Skill-07-RestAPI) · [Browse all repositories](https://github.com/Yeswant0106?tab=repositories)
+[Read the Spring Boot implementation](https://github.com/Yeswant0106/java-fullstack-development/tree/main/Skill-07-RestAPI) · [Browse all repositories](https://github.com/Yeswant0106?tab=repositories)
 
 [![Profile links](https://github.com/Yeswant0106/Yeswant0106/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/Yeswant0106/actions/workflows/ci.yml)
