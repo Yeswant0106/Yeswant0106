@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - name: Check featured projects and public URLs
         run: |
           grep -q '^# ' README.md
@@ -16,3 +16,9 @@ jobs:
             grep -Fq "]($url)" README.md
             curl --fail --silent --show-error --location --retry 3 --max-time 30 -o /dev/null "$url"
           done
+
+      - name: Check profile structure and badge
+        run: |
+          test "$(grep -c '^# ' README.md)" -eq 1
+          grep -Fq "/$GITHUB_REPOSITORY/actions/workflows/ci.yml/badge.svg?branch=main" README.md
+          test "$(grep -c '^| \[' README.md)" -eq 4
