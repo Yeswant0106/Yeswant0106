@@ -1,5 +1,7 @@
 # Hi, I’m Yeswanth 👋
 
+[![Profile links](https://github.com/Yeswant0106/Yeswant0106/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/Yeswant0106/actions/workflows/ci.yml)
+
 I’m a computer science engineering student exploring how Java applications are built, tested and deployed.
 
 I work with Spring Boot and MySQL on the backend. My cloud labs cover packaging applications with Docker and Helm, checking changes with GitHub Actions and planning recovery on Azure.
