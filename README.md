@@ -4,6 +4,8 @@
 
 I’m a computer science engineering student looking for Java backend and cloud engineering roles. I build REST APIs with Spring Boot and MySQL, package applications with Docker and Helm, and test changes with GitHub Actions.
 
+[**Explore my portfolio and print my project résumé**](https://yeswanth-java-cloud.tonedmetal8192.chatgpt.site/) · Try the course API simulation and Helm example in your browser.
+
 ## Selected projects
 
 | Project | What to review |
